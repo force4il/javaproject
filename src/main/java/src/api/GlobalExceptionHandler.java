@@ -10,10 +10,7 @@ import org.springframework.web.method.annotation.MethodArgumentTypeMismatchExcep
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.multipart.MultipartException;
 
-import src.exceptions.api.ApiException;
-import src.exceptions.api.FileStorageException;
-import src.exceptions.api.TreeApiException;
-import src.exceptions.api.ValidationException;
+import src.exceptions.api.*;
 import src.exceptions.tree.TreeOperationException;
 import src.exceptions.MigrationException;
 

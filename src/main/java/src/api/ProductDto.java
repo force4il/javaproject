@@ -29,30 +29,13 @@ public record ProductDto(
         int discount = discountPercent == null ? 0 : discountPercent;
 
         return switch (kind) {
-            case "Product" -> new Product(
-                    itemNumber,
-                    productName,
-                    category,
-                    price,
-                    remainder,
-                    supplier,
-                    countryOfOrigin,
-                    discount,
-                    manufactureDate
+            case "Product" -> new Product(itemNumber, productName, category,
+                    price, remainder, supplier, countryOfOrigin,
+                    discount, manufactureDate
             );
-
-            case "Warranty" -> new ProductWithWarranty(
-                    itemNumber,
-                    productName,
-                    category,
-                    price,
-                    remainder,
-                    startOfWarranty,
-                    warrantyMonths == null ? 0 : warrantyMonths,
-                    supplier,
-                    countryOfOrigin,
-                    discount,
-                    manufactureDate
+            case "Warranty" -> new ProductWithWarranty(itemNumber, productName, category,
+                    price, remainder, startOfWarranty, warrantyMonths == null ? 0 : warrantyMonths,
+                    supplier, countryOfOrigin, discount, manufactureDate
             );
             case "Discontinued" -> throw new ReadOnlyException("Нельзя создавать read-only товар через API");
             default -> throw new ValidationException("Неизвестный тип товара");
