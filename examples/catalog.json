@@ -1,0 +1,190 @@
+{
+  "schema_version" : 2,
+  "items" : [ {
+    "type" : "Product",
+    "itemNumber" : 101,
+    "productName" : "Ноутбук Lenovo IdeaPad",
+    "category" : "Электроника",
+    "price" : 54990,
+    "remainder" : 12,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Product",
+    "itemNumber" : 102,
+    "productName" : "Мышь Logitech M185",
+    "category" : "Аксессуары",
+    "price" : 1290,
+    "remainder" : 48,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 103,
+    "productName" : "Монитор Dell P2422H",
+    "category" : "Электроника",
+    "price" : 24990,
+    "remainder" : 7,
+    "startOfWarranty" : "2024-06-15",
+    "warrantyMonths" : 24,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 104,
+    "productName" : "Клавиатура Logitech K380",
+    "category" : "Аксессуары",
+    "price" : 3990,
+    "remainder" : 15,
+    "startOfWarranty" : "2025-01-10",
+    "warrantyMonths" : 12,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Discontinued",
+    "itemNumber" : 105,
+    "productName" : "Факс Panasonic KX-FT987",
+    "category" : "Офис",
+    "price" : 8990,
+    "remainder" : 0
+  }, {
+    "type" : "Product",
+    "itemNumber" : 106,
+    "productName" : "Веб-камера Logitech C920",
+    "category" : "Аксессуары",
+    "price" : 7490,
+    "remainder" : 3,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 107,
+    "productName" : "Принтер HP LaserJet M110",
+    "category" : "Офис",
+    "price" : 18990,
+    "remainder" : 2,
+    "startOfWarranty" : "2023-11-20",
+    "warrantyMonths" : 36,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Discontinued",
+    "itemNumber" : 108,
+    "productName" : "Модем USRobotics 56K",
+    "category" : "Сетевое",
+    "price" : 2190,
+    "remainder" : 0
+  }, {
+    "type" : "Product",
+    "itemNumber" : 109,
+    "productName" : "SSD Samsung 980 1TB",
+    "category" : "Комплектующие",
+    "price" : 8990,
+    "remainder" : 25,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 110,
+    "productName" : "ИБП APC Back-UPS 650",
+    "category" : "Питание",
+    "price" : 7990,
+    "remainder" : 9,
+    "startOfWarranty" : "2025-03-01",
+    "warrantyMonths" : 24,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Product",
+    "itemNumber" : 111,
+    "productName" : "Кулер Noctua NH-U12S",
+    "category" : "Комплектующие",
+    "price" : 6990,
+    "remainder" : 6,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Product",
+    "itemNumber" : 112,
+    "productName" : "Корпус Fractal Design Core 1000",
+    "category" : "Комплектующие",
+    "price" : 4590,
+    "remainder" : 4,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 113,
+    "productName" : "Картридж HP CF248A",
+    "category" : "Офис",
+    "price" : 3290,
+    "remainder" : 30,
+    "startOfWarranty" : "2025-02-14",
+    "warrantyMonths" : 6,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Discontinued",
+    "itemNumber" : 114,
+    "productName" : "Дисковод FDD 3.5",
+    "category" : "Ретро",
+    "price" : 1990,
+    "remainder" : 1
+  }, {
+    "type" : "Product",
+    "itemNumber" : 115,
+    "productName" : "Монитор LG 27UL500",
+    "category" : "Электроника",
+    "price" : 27990,
+    "remainder" : 5,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 116,
+    "productName" : "Сетевой фильтр Pilot-S",
+    "category" : "Питание",
+    "price" : 1590,
+    "remainder" : 22,
+    "startOfWarranty" : "2025-04-05",
+    "warrantyMonths" : 12,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Product",
+    "itemNumber" : 117,
+    "productName" : "Коврик для мыши A4Tech",
+    "category" : "Аксессуары",
+    "price" : 590,
+    "remainder" : 80,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Product",
+    "itemNumber" : 118,
+    "productName" : "Термопаста Arctic MX-4",
+    "category" : "Комплектующие",
+    "price" : 890,
+    "remainder" : 45,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Warranty",
+    "itemNumber" : 119,
+    "productName" : "Роутер TP-Link Archer AX23",
+    "category" : "Сетевое",
+    "price" : 5490,
+    "remainder" : 11,
+    "startOfWarranty" : "2024-12-01",
+    "warrantyMonths" : 24,
+    "supplier" : "",
+    "countryOfOrigin" : ""
+  }, {
+    "type" : "Discontinued",
+    "itemNumber" : 120,
+    "productName" : "Плоттер HP DesignJet 500",
+    "category" : "Офис",
+    "price" : 45900,
+    "remainder" : 0
+  } ]
+}
